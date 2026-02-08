@@ -1,0 +1,11 @@
+flask
+flask-cors
+opencv-python
+opencv-python-headless
+ultralytics
+torch
+torchvision
+torchaudio
+numpy
+pillow
+requests
